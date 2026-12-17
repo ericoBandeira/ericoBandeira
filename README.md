@@ -1,47 +1,70 @@
-### Hi there 👋
+<h1 align="center">Hi, I'm Érico 👋</h1>
 
-Hey, my name is Érico I am software engineering graduated from the University of Brasilia (UnB) passionate about Web and Mobile development always in search of learning more!
-
-#### 🛠 Languages and tools:<p>
-
-![ReactJS](https://img.shields.io/badge/ReactJS%20-%2314354C.svg?&style=for-the-badge&logo=react&logoColor=white)
-![ReactNative](https://img.shields.io/badge/ReactNative%20-%2314354C.svg?&style=for-the-badge&logo=react&logoColor=white)
-![ruby](https://img.shields.io/badge/ruby%20-%23CC0000.svg?&style=for-the-badge&logo=ruby&logoColor=white)
-![python](https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white)
-![django](https://img.shields.io/badge/django%20-%23092E20.svg?&style=for-the-badge&logo=django&logoColor=white)
-![javascript](https://img.shields.io/badge/javascript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=white)
-![typecript](https://img.shields.io/badge/typescript%20-%2314354C.svg?&style=for-the-badge&logo=typescript&logoColor=white)
-![postgres](https://img.shields.io/badge/postgres-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
-![mysql](https://img.shields.io/badge/mysql-4479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
-![redis](https://img.shields.io/badge/redis%20-%23CC0000.svg?&style=for-the-badge&logo=redis&logoColor=white)
-![html](https://img.shields.io/badge/html%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/css%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white) 
-![docker](https://img.shields.io/badge/docker-%232496ED.svg?&style=for-the-badge&logo=docker&logoColor=white)
-![git](https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white) 
-![c++](https://img.shields.io/badge/C++%20-%23CC0000.svg?&style=for-the-badge&logo=c&logoColor=white)
-![c](https://img.shields.io/badge/C%20-%23CC0000.svg?&style=for-the-badge&logo=c&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/-VSCode-05122A?&style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-05122A?&style=for-the-badge&logo=markdown&logoColor=white)
-![Node](https://img.shields.io/badge/Node.JS-339933?&style=for-the-badge&logo=node.js&logoColor=white)
-![Latex](https://img.shields.io/badge/Latex-008080?&style=for-the-badge&logo=latex&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?&style=for-the-badge&logo=jenkins&logoColor=white)
-![NextJS](https://img.shields.io/badge/Next.JS-000000?&style=for-the-badge&logo=next.js&logoColor=white)
-
-## &#x1f4c8; GitHub Stats
-
-<p align = "center">
-  <img src = "https://github-readme-stats.vercel.app/api?username=ericoBandeira&show_icons=true&theme=dark&line_height=40">
-  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=ericoBandeira&theme=dark">
+<p align="center">
+  <b>Software Engineer · React & React Native · Mentor</b><br/>
+  📍 Recife, Brazil · 🌎 Open to fully remote roles worldwide
 </p>
 
+---
 
-Are you interested in starting a project?  <img src="./code-dog.gif" width="155" border="0" align="right" alt="side Image" /> &nbsp;  
-You already know how to call me 😉
+### 🧑‍💻 About me
+
+- 🎓 Software Engineering graduate from the **University of Brasília (UnB)**
+- 📱 I build **web and mobile apps**, mostly with **React, React Native and TypeScript**
+- 🤖 Currently doing a postgraduate program in **Software Engineering with AI** (UniPDS), focused on using AI in real-world development
+- 🧭 I mentor developers and run **mock interviews for international positions**, and I maintain a technical Q&A platform for my mentees
+- 💼 Looking for **100% remote** opportunities with React / React Native
+
+### 🛠 Tech stack
+
+**Front-end & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Back-end & Data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Tools & DevOps**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+**Currently exploring**
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![AI](https://img.shields.io/badge/AI--assisted_development-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### 📈 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ericoBandeira&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ericoBandeira&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📫 Let's talk
+
+<img src="./code-dog.gif" width="155" align="right" alt="Coding dog" />
+
+Hiring for a remote React / React Native role, want to build something together, or need a mock interview? Reach out 😉
 
 <a href="https://www.linkedin.com/in/ericobandeira/">
-  <img alt="Érico Bandeira LinkedIn" src="https://img.shields.io/badge/-LinkedIn-1A4730?style=flat-square&logo=Linkedin&logoColor=white" />
+  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:ericobandeira@hotmail.com">
-  <img alt="Érico Bandeira Email" src="https://img.shields.io/badge/-E--mail-1A4730?style=flat-square&logo=Gmail&logoColor=white" />
+  <img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
 </a>
